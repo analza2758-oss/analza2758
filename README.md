@@ -78,7 +78,7 @@ Every project, certification and challenge is an opportunity to grow and transfo
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,html,figma,git,github,vscode" />
+<img src="https://skillicons.dev/icons?i=java,figma,github,vscode" />
 
 </div>
 
