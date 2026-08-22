@@ -66,39 +66,6 @@ Every project, certification and challenge is an opportunity to grow and transfo
 
 <br>
 
-## ⌜ TECH_STACK ⌟
-
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=java,figma,github,vscode" />
-
-</div>
-
-<br>
-
-<div align="center">
-
-</div>
-
-<br>
-
-## ⌜ CURRENT_QUEST ⌟
-
-```text
-[✓] Learning Java
-
-[✓] Learning HTML
-
-[✓] Exploring Figma
-
-[ ] Creating amazing projects
-
-[ ] Building my portfolio
-
-[ ] Becoming a great developer
-```
-
 <br>
 
 <div align="center">
