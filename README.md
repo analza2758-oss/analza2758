@@ -1,6 +1,6 @@
 
 <div align="center">
-<img src="./assets/banner.png" width="100%">
+<img [src="./assets/banner.png" width="100%"](https://pin.it/7qCx8rG0P)>
 <br>
   
 # Ana Luiza Martins Pereira 
