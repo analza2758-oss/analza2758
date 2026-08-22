@@ -17,7 +17,6 @@
 
 <div align="center">
 
-*:･ﾟ✧*:･ﾟ✦　　　✦　　　*:･ﾟ✧*:･ﾟ✦
 
 </div>
 
@@ -36,12 +35,6 @@ name: Ana Luiza Martins Pereira
 course: Computer Science
 
 semester: 1st
-
-current_focus:
-  - Java
-  - HTML
-  - Figma
-  - Programming Logic
 
 status: Learning and building.
 ```
