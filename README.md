@@ -143,7 +143,3 @@ https://www.credly.com/badges/92aed652-7702-4ccf-a7fe-22748ba5c24d/public_url
 <img src="./assets/moon.gif" width="100%">
 
 <br>
-
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=FF00FF"/>
-
